@@ -1,0 +1,20 @@
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "admin",
+            "UserId": "AIDASGHYTQE4CUX76LK5B",
+            "Arn": "arn:aws:iam::150845227320:user/admin",
+            "CreateDate": "2025-06-23T07:44:47+00:00",
+            "PasswordLastUsed": "2025-07-25T07:43:07+00:00"
+        },
+        {
+            "Path": "/",
+            "UserName": "sadiq-tf",
+            "UserId": "AIDASGHYTQE4FWKY5IOM4",
+            "Arn": "arn:aws:iam::150845227320:user/sadiq-tf",
+            "CreateDate": "2025-07-28T09:12:44+00:00",
+            "PasswordLastUsed": "2025-09-25T14:20:04+00:00"
+        }
+    ]
+}
